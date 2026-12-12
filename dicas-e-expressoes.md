@@ -1,10 +1,16 @@
-# minhas_expressoes
+# dicas e expressões
 
-A space for raw thoughts, short notes, and terminal memes.
+Feed de frases, dicas de terminal e expressões.
 
 ---
 
+### hood
 > *"Understand what happens under the hood. Learn to code: AI won't let you do illegal things — but you can. 😎"*
+
+---
+
+### txt-ide
+> *"When needed, even a plain `.txt` becomes a dev environment."*
 
 ---
 

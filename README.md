@@ -11,8 +11,7 @@ I work from the terminal. Linux Mint (Cinnamon) on desktop, Termux on mobile, Ne
 **Explore**
 
 - **[projetos](projetos.md)** — tools, scripts, and things I've built
-- **[my_history](my_history.md)** — notes, posts, and the road so far
-- **[minhas_expressoes](minhas_expressoes.md)** — thoughts, memes, and raw expressions
+- **[dicas e expressões](dicas-e-expressoes.md)** — feed of tips, raw thoughts, and terminal expressions
 
 **Tools I actually use**
 
@@ -32,10 +31,10 @@ Linus Torvalds, the Vim & Neovim teams, the creators of classic terminal tools, 
 
 Languages: English (reading/writing) · Spanish (basic). Off the keyboard: FC Barcelona.
 
-**Real life & support**
+**Health & real life**
 
-I am currently raising funds to cover a medical exam — and, depending on the results, a necessary surgery. If my work, scripts, or open-source tools have ever been useful to you and you'd like to support my health, [read more or reach out here](my_history.md#health--support).
+I've been dealing with a chronic condition for over 9 years and I'm currently raising funds for a medical evaluation (general practice / orthopedics, X-rays, and blood tests to investigate possible chronic osteomyelitis). Any support starting from **$1 USD** is deeply appreciated — [gostaria de apoiar minha saúde, leia mais ou entre em contato aqui](minha-historia.md#saude). Notas, publicações e a jornada até aqui: [minha história](minha-historia.md).
 
 ---
 
-No roadmap, no Discord, no newsletter. Just code, when I have something to show. By (diasval96) > Dias Valente 96
+No roadmap, no Discord, no newsletter. Just code, when I have something to show. By [(diasval96)](projetos.md) > Dias Valente 96
