@@ -1,7 +1,5 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=050505&height=90&section=header&text=DIASVAL96&fontSize=36&fontColor=ff9030&fontAlignY=55&desc=independent%20dev%20%E2%80%A2%20python%20%E2%80%A2%20terminal&descAlignY=80&descSize=13&descColor=9ca3af" width="100%" />
-<br>
-<img src="assets/dv96.jpg" alt="Dias Valente 96" width="180" />
 </div>
 
 Independent dev (`Dias Valente 96`). I build small open-source tools — CLI utilities, bots, and automation across web, mobile, desktop, and games. Most of what I ship started as a script I needed for myself and kept around.
