@@ -1,41 +1,41 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=050505&height=90&section=header&text=DIASVAL96&fontSize=36&fontColor=ff9030&fontAlignY=55&desc=Dev%20independente%20%E2%80%A2%20Open%20source%20%E2%80%A2%20Curioso%20e%20apaixonado%20por%20tecnologia.&descAlignY=80&descSize=13&descColor=9ca3af" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=050505&height=90&section=header&text=DIASVAL96&fontSize=36&fontColor=ff9030&fontAlignY=55&desc=independent%20Dev%20%E2%80%A2%20Open%20source%20%E2%80%A2%20Curious%20and%20passionate%20about%20technology.&descAlignY=80&descSize=13&descColor=9ca3af" width="100%" />
 </div>
 
-Dev independente. Crio apps e jogos (Mobile, Desktop, Web), além de pequenas ferramentas open-source — utilitários CLI, bots e automação. Boa parte do que publico começou como um script que eu precisava para mim e mantive por perto.
+Independent dev. I build apps and games (Mobile, Desktop, Web), plus small open-source tools — CLI utilities, bots, and automation. Most of what I ship started as a script I needed for myself and kept around.
 
-Trabalho a partir do terminal. Linux Mint (Cinnamon) no desktop, Termux no mobile, Neovim para editar — e, quando preciso, até um `.txt` simples vira ambiente de dev.
+I work from the terminal. Linux Mint (Cinnamon) on desktop, Termux on mobile, Neovim for editing — and when needed, even a plain `.txt` becomes a dev environment.
 
-> *"Entenda o que acontece por baixo do capô. Aprendam a programar: a IA não vai aceitar você fazer coisas ilegais — mas você pode. 😎"*
+> *"Understand what happens under the hood. Learn to code: AI won't let you do illegal things — but you can. 😎"*
 
-**Explorar**
+**Explore**
 
-- **[Projetos](projects.md)** — ferramentas, scripts e coisas que já construí
-- **[Dicas e expressões](tips-and-expressions.md)** — ideias, memes e expressões diretas
-- **[Respeitos e influências](influences.md)** — referências, inspirações e bases
-- **[Cursos e certificados](courses-and-certificates.md)** — registros de estudo, cursos e certificados
+- **[Projects](projects.md)** — tools, scripts, and things I've built
+- **[Tips & expressions](tips-and-expressions.md)** — thoughts, memes, and raw expressions
+- **[Respects & influences](influences.md)** — respects, inspirations, and foundations
+- **[Courses & certificates](courses-and-certificates.md)** — study logs, courses, and certificates
 
-**Ferramentas que eu uso de verdade**
+**Tools that I use most often**
 
-Python, Shell / Zsh, Linux / Termux, Git e JSON.
+Python • Shell • Zsh • Linux • Windows • Termux • Git and JSON.
 
-**O que eu amo explorar**
+**What I love exploring**
 
-Assembly, C, C++, C#, Go, Lua, PHP puro, COBOL, Java e JS — movido por pura curiosidade e pela vontade de entender o que a máquina está fazendo por baixo.
+Assembly, C, C++, C#, Go, Lua, vanilla PHP, COBOL, Java, and JS — driven by pure curiosity and the love of understanding what the machine is actually doing underneath.
 
-**Outros lugares e notas**
+**Elsewhere & notes**
 
 [![PyPI](https://img.shields.io/badge/-pypi-ff9030?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/user/diasval96)
 
-Idiomas: Inglês (leitura/escrita) · Espanhol (básico).
+Languages: Portuguese (official) · English (reading/writing) · Spanish (basic).
 
-Clube do coração:
-- **[FC Barcelona](https://www.fcbarcelona.com/en/)** — Visca el Barça, Visca Catalunya 🔴🔵
+Favorite club:
+- **[FC Barcelona](https://www.fcbarcelona.com/en/)** — Visca Barça Visca Catalunya 🔴🔵
 
-**Vida real e apoio**
+**Real life & support**
 
 I am currently raising funds to cover a medical exam — and, depending on the results, a necessary surgery. If my work, scripts, or open-source tools have ever been useful to you and you'd like to support my health, [read more or reach out here](my-history.md) • **[History](my-history.md)** — notes, posts, and the road so far
 
 ---
 
-Sem roadmap, sem Discord, sem newsletter. Só código, quando eu tiver algo para mostrar. Por [(diasval96)](projects.md) > Dias Valente 96
+No roadmap, no Discord, no newsletter. Just code, when I have something to show. By [(diasval96)](projects.md) > Dias Valente 96
