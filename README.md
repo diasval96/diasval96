@@ -1,9 +1,41 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=050505&height=90&section=header&text=DIASVAL96&fontSize=36&fontColor=ff9030&fontAlignY=55&desc=independent%20dev%20%E2%80%A2%20software%20%26%20game%20dev&descAlignY=80&descSize=13&descColor=9ca3af" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=050505&height=90&section=header&text=DIASVAL96&fontSize=36&fontColor=ff9030&fontAlignY=55&desc=independent%20dev%20%E2%80%A2%20python%20%E2%80%A2%20terminal&descAlignY=80&descSize=13&descColor=9ca3af" width="100%" />
 </div>
 
 Independent dev. I build small open-source tools — CLI utilities, bots, and automation across web, mobile, desktop, and games. Most of what I ship started as a script I needed for myself and kept around.
 
 I work from the terminal. Linux Mint (Cinnamon) on desktop, Termux on mobile, Neovim for editing — and when needed, even a plain `.txt` becomes a dev environment.
 
-> *"Understand what happens under the hood. Learn to code: AI has guardrails — if you master the code, you don't."*
+> *"Understand what happens under the hood. Learn to code: AI won't let you do illegal things — but you can. 😎"*
+
+**Explore**
+
+- **[projects](projects.md)** — tools, scripts, and things I've built
+- **[my-history](my-history.md)** — notes, posts, and the road so far
+- **[tips-and-expressions](tips-and-expressions.md)** — thoughts, memes, and raw expressions
+
+**Tools I actually use**
+
+Python, Shell / Zsh, Linux / Termux, Git, and JSON.
+
+**What I love exploring**
+
+Assembly, C, C++, C#, Go, Lua, vanilla PHP, COBOL, Java, and JS — driven by pure curiosity and the love of understanding what the machine is actually doing underneath.
+
+**Respects & influences**
+
+Linus Torvalds, the Vim & Neovim teams, the creators of classic terminal tools, and every programmer from the pioneers of computing to modern builders who laid the foundations we run on.
+
+**Elsewhere & notes**
+
+[![PyPI](https://img.shields.io/badge/-pypi-ff9030?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/user/diasval96)
+
+Languages: English (reading/writing) · Spanish (basic). Off the keyboard: FC Barcelona.
+
+**Real life & support**
+
+I am currently raising funds to cover a medical exam — and, depending on the results, a necessary surgery. If my work, scripts, or open-source tools have ever been useful to you and you'd like to support my health, [read more or reach out here](my-history.md).
+
+---
+
+No roadmap, no Discord, no newsletter. Just code, when I have something to show. By [(diasval96)](projects.md) > Dias Valente 96
