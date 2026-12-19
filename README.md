@@ -10,8 +10,9 @@ I work from the terminal. Linux Mint (Cinnamon) on desktop, Termux on mobile, Ne
 
 **Explore**
 
-- **[projects](projects.md)** — tools, scripts, and things I've built
-- **[tips-and-expressions](tips-and-expressions.md)** — thoughts, memes, and raw expressions
+- **[Projects](projects.md)** — tools, scripts, and things I've built
+- **[Tips & expressions](tips-and-expressions.md)** — thoughts, memes, and raw expressions
+- **[Respects & influences](influences.md)** — respects, inspirations, and foundations
 
 **Tools I actually use**
 
@@ -20,10 +21,6 @@ Python, Shell / Zsh, Linux / Termux, Git, and JSON.
 **What I love exploring**
 
 Assembly, C, C++, C#, Go, Lua, vanilla PHP, COBOL, Java, and JS — driven by pure curiosity and the love of understanding what the machine is actually doing underneath.
-
-**Respects & influences**
-
-Linus Torvalds, the Vim & Neovim teams, the creators of classic terminal tools, and every programmer from the pioneers of computing to modern builders who laid the foundations we run on.
 
 **Elsewhere & notes**
 
