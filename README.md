@@ -1,10 +1,10 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=050505&height=90&section=header&text=DIASVAL96&fontSize=36&fontColor=ff9030&fontAlignY=55&desc=independent%20Dev%20%E2%80%A2%20Open%20source%20%E2%80%A2%20Curious%20and%20passionate%20about%20technology.&descAlignY=80&descSize=13&descColor=9ca3af" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=050505&height=112&section=header&text=DIASVAL96&fontSize=38&fontColor=ff9030&fontAlignY=44&desc=Independent%20Dev%20%E2%80%A2%20Open%20source%20%E2%80%A2%20Curious%20%26%20passionate%20about%20tech&descAlignY=76&descSize=14&descColor=9ca3af" width="100%" />
 </div>
 
 Independent dev. I build apps and games (Mobile, Desktop, Web), plus small open-source tools — CLI utilities, bots, and automation. Most of what I ship started as a script I needed for myself and kept around.
 
-I work from the terminal. Linux Mint (Cinnamon) on desktop, Termux on mobile, Neovim for editing — and when needed, even a plain `.txt` becomes a dev environment.
+I work from the terminal. Linux Mint (Cinnamon) and Windows on desktop, Termux on mobile, Neovim for editing — and when needed, even a plain `.txt` becomes a dev environment.
 
 > *"Understand what happens under the hood. Learn to code: AI won't let you do illegal things — but you can. 😎"*
 
@@ -21,7 +21,7 @@ Python • Shell • Zsh • Linux • Windows • Termux • Git and JSON.
 
 **What I love exploring**
 
-Assembly, C, C++, C#, Go, Lua, vanilla PHP, COBOL, Java, and JS — driven by pure curiosity and the love of understanding what the machine is actually doing underneath.
+Assembly, C, C++, C#, Go, Lua, vanilla PHP, COBOL, Java, and JS — driven by pure curiosity and a love of understanding what the machine/software actually does inside, line by line, all the way to the core.
 
 **Elsewhere & notes**
 
@@ -30,7 +30,7 @@ Assembly, C, C++, C#, Go, Lua, vanilla PHP, COBOL, Java, and JS — driven by pu
 Languages: Portuguese (official) · English (reading/writing) · Spanish (basic).
 
 Favorite club:
-- **[FC Barcelona](https://www.fcbarcelona.com/en/)** — Visca Barça Visca Catalunya 🔴🔵
+- **[FC Barcelona](https://www.fcbarcelona.com/en/)** — Visca el Barça i Visca Catalunya 🔵🔴
 
 **Real life & support**
 
