@@ -13,6 +13,7 @@ I work from the terminal. Linux Mint (Cinnamon) on desktop, Termux on mobile, Ne
 - **[Projects](projects.md)** — tools, scripts, and things I've built
 - **[Tips & expressions](tips-and-expressions.md)** — thoughts, memes, and raw expressions
 - **[Respects & influences](influences.md)** — respects, inspirations, and foundations
+- **[Courses & certificates](courses-and-certificates.md)** — study logs, courses, and certificates
 
 **Tools I actually use**
 
@@ -26,11 +27,16 @@ Assembly, C, C++, C#, Go, Lua, vanilla PHP, COBOL, Java, and JS — driven by pu
 
 [![PyPI](https://img.shields.io/badge/-pypi-ff9030?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/user/diasval96)
 
-Languages: English (reading/writing) · Spanish (basic). Off the keyboard: FC Barcelona.
+Languages: English (reading/writing) · Spanish (basic).
+
+Favorite club:
+- **[Fc Barcelona](https://www.fcbarcelona.com/en/)** — Visca Barça Visca Catalunha 🔴🔵
 
 **Real life & support**
 
-I am currently raising funds to cover a medical exam — and, depending on the results, a necessary surgery. If my work, scripts, or open-source tools have ever been useful to you and you'd like to support my health, [read more or reach out here](my-history.md). - **[histórias](my-history.md)** — notes, posts, and the road so far
+I am currently raising funds to cover a medical exam — and, depending on the results, a necessary surgery. If my work, scripts, or open-source tools have ever been useful to you and you'd like to support my health, [read more or reach out here](my-history.md).
+
+- **[History](my-history.md)** — notes, posts, and the road so far
 
 ---
 
